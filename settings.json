@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "ReddzSMP.aternos.me"
+    "port": 33009,
     "version": "",
     "try-creative": false
   },
